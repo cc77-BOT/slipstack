@@ -14,6 +14,16 @@
 
 ![设置页](docs/screenshots/settings.png)
 
+## 下载
+
+不想折腾 Python 环境，直接用免安装版：
+
+**[Slipstack 1.2.2 · Windows 64 位（免安装）](https://github.com/cc77-BOT/slipstack/releases/latest)**
+
+解压后双击 `Slipstack.exe` 就能跑，首次启动会让你选一个照片目录。删除操作进系统回收站，可撤销。
+
+想从源码跑或自己打包，看下面的[运行](#运行)和[打包](#打包windows)两节。
+
 ## 路线图
 
 - [x] 阶段一：上下滑动浏览照片
