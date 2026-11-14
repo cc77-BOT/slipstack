@@ -1,0 +1,5 @@
+PySide6>=6.6
+Pillow>=10.0
+pillow-heif>=0.13
+send2trash>=1.8
+platformdirs>=4.0

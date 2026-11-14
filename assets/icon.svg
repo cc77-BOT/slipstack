@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!--
+    Slipstack 图标：外虚线方框 + 三张等大圆角照片卡斜向叠放 + 向右的弧形箭头。
+    - 卡片用纯黑填充 + 白色虚线描边：黑底挡住背后的线，叠放才不会糊成一团；
+    - 三张卡各带一点轻微旋转（-5° / 2° / 9°），像手工摆出来的一叠照片；
+    - 箭头沿"滑走"方向从左下扫到右侧。
+    小尺寸（16/24/32）另用 icon-solid.svg，保证任务栏里仍然清晰。
+  -->
+  <rect width="512" height="512" rx="116" fill="#000000"/>
+
+  <!-- 外层画布虚线框：低透明度，只作结构，不抢主体 -->
+  <rect x="46" y="46" width="420" height="420" rx="44"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.38"
+        stroke-width="6" stroke-dasharray="22 20" stroke-linejoin="round"/>
+
+  <!-- 三张照片卡：从后往前画（先画最上面那张，最后画最前面那张） -->
+  <g transform="rotate(9 312 185)">
+    <rect x="241" y="114" width="142" height="142" rx="33"
+          fill="#000000" stroke="#FFFFFF" stroke-width="10"
+          stroke-dasharray="26 20" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(2 254 241)">
+    <rect x="183" y="170" width="142" height="142" rx="33"
+          fill="#000000" stroke="#FFFFFF" stroke-width="10"
+          stroke-dasharray="26 20" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(-5 196 297)">
+    <rect x="125" y="226" width="142" height="142" rx="33"
+          fill="#000000" stroke="#FFFFFF" stroke-width="10"
+          stroke-dasharray="26 20" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 弧形箭头：指向右方，表示「滑走一张」 -->
+  <path d="M88 428 C 176 470, 322 464, 430 396"
+        fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+  <path d="M384.2 400.6 L 430 396 L 406.4 436.0"
+        fill="none" stroke="#FFFFFF" stroke-width="13"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
