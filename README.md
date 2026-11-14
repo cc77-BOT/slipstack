@@ -2,9 +2,17 @@
 
 参考抖音刷视频交互的桌面端沉浸式照片清理工具（开源，MIT）。
 
+*A TikTok-style swipe photo organizer for the desktop — swipe to browse, drag to archive, swipe right to delete. Built with PySide6.*
+
 名字来自 **slip**（滑走一张）+ **stack**（一叠照片）：一叠照片，滑一张、少一张。
 
 > 灵感来自 iOS 的 SlideBox：让整理照片变成一件快速、流畅、几乎上瘾的事。
+
+![Slipstack 主界面](docs/screenshots/main.png)
+
+*上下滑动切照片；长按 0.3 秒拿起后左拖选归档文件夹、右拖删除。*
+
+![设置页](docs/screenshots/settings.png)
 
 ## 路线图
 
