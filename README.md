@@ -10,7 +10,7 @@
 
 ![Slipstack 操作演示](docs/screenshots/swipe-demo.gif)
 
-*长按 0.3 秒拿起，往左拖到文件夹上松手就归档；往右拖则是删除（进回收站，可撤销）。*
+*演示：长按 0.3 秒拿起 → 往左拖到「旅行」上松手归档 → 下一张往右拖删除（进回收站）→ Ctrl+Z 撤销还原。*
 
 ![Slipstack 主界面](docs/screenshots/main.png)
 
