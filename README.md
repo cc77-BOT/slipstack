@@ -8,6 +8,10 @@
 
 > 灵感来自 iOS 的 SlideBox：让整理照片变成一件快速、流畅、几乎上瘾的事。
 
+![Slipstack 操作演示](docs/screenshots/swipe-demo.gif)
+
+*长按 0.3 秒拿起，往左拖到文件夹上松手就归档；往右拖则是删除（进回收站，可撤销）。*
+
 ![Slipstack 主界面](docs/screenshots/main.png)
 
 *上下滑动切照片；长按 0.3 秒拿起后左拖选归档文件夹、右拖删除。*
